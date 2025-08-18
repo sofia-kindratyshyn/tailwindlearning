@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" class="">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="/src/style.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Tailwind CSS</title>
+</head>
+
+<body
+  class="min-h-lvh bg-blue-100 dark:bg-gray-900 flex flex-col justify-center items-center text-gray-900 dark:text-gray-100 transition-colors duration-300 p-[50px]">
+  <label class="inline-flex items-center cursor-pointer mb-8"> <input type="checkbox" class="sr-only peer"
+      id="theme-toggle" />
+    <div
+      class="relative w-11 h-6 rounded-full bg-gray-300 transition-colors duration-300 peer-checked:bg-blue-600 after:content-[''] after:absolute after:w-4 after:h-4 after:bg-white after:rounded-full after:transform after:transition-transform after:duration-300 after:top-1 after:left-1 peer-checked:after:translate-x-2.5">
+    </div> <span class="ml-3">Dark Mode</span>
+  </label>
+  <div class="max-w-sm w-full p-6 flex flex-col justify-center items-center">
+    <div
+      class="bg-white dark:bg-gray-800 rounded-4xl mb-6 p-10 lg:min-w-6xl lg:p-20 flex justify-between transition-colors duration-300 hover:shadow-xl">
+      <div class="mr-1">
+        <h1 class="text-2xl font-bold md:text-2xl mb-2 lg:text-7xl">Sofia Kindratyshyn</h1>
+        <p class="text-xl lg:text-2xl">Inspired Frontend developer</p>
+      </div>
+      <div class="rounded-4xl bg-gray-300 dark:bg-gray-700 inline-block max-h-12.5 transition-colors duration-300"> <svg
+          width="50" height="50">
+          <use href="./public/avatar-15.svg"></use>
+        </svg> </div>
+    </div>
+    <!-- <button class="text-xl lg:text-2xl text-white bg-blue-900 hover:bg-blue-950 rounded-2xl p-5 transition-colors duration-300">Contact me</button> -->
+  </div>
+  <div class="flex flex-wrap justify-between lg:min-w-289">
+    <div class="p-10 bg-white dark:bg-gray-800 rounded-4xl">
+      <h2 class="text-3xl mb-7">Welcome to my path into learning Tailwind CSS!</h2>
+      <p class="text-2xl">I used an official <a href="https://tailwindcss.com/docs"
+          class="text-blue-500 underline">documentaion</a> </p>
+    </div>
+    <div class="p-6 bg-white dark:bg-gray-800 rounded-4xl hover:rotate-5 min-w-2/6"> <svg width="200">
+        <use href="./public/tailwindcss-logotype.svg"></use>
+      </svg> </div>
+  </div>
+  <div class="p-20 mt-20 bg-white dark:bg-gray-800 lg:min-w-289 transform-3d flex justify-center">
+    <h2
+      class="text-7xl text-blue-900 dark:text-blue-400 font-medium rounded-xl transition-all hover:text-8xl hover:scale-3d hover:shadow-xl">
+      Hover text to see the magic </h2>
+  </div>
+  <section
+    class="mt-[50px] w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-gray-800 shadow-sm">
+    <div class="px-6 py-5">
+      <h2 class="text-6xl font-semibold text-slate-900 dark:text-gray-100">Today</h2>
+    </div>
+    <ul class="divide-y divide-slate-100 dark:divide-slate-700">
+      <li>
+        <div class="flex items-center gap-4 px-6 py-4"> <input type="checkbox" id="task1"
+            class="peer h-5 w-5 appearance-none rounded-md border-2 border-slate-300 transition-all checked:border-indigo-600 checked:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+          <label for="task1"
+            class="flex-1 cursor-pointer text-slate-700 dark:text-gray-100 transition-colors peer-checked:text-slate-400 peer-checked:line-through text-4xl">
+            Create a to do list </label> <button
+            class="shrink-0 rounded-xl p-2 text-slate-400 transition hover:bg-slate-50 dark:hover:bg-gray-900 hover:text-slate-600"
+            aria-label="Remove">✕</button>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center gap-4 px-6 py-4"> <input type="checkbox" id="task2"
+            class="peer h-5 w-5 appearance-none rounded-md border-2 border-slate-300 transition-all checked:border-indigo-600 checked:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+          <label for="task2"
+            class="flex-1 cursor-pointer text-slate-700 dark:text-gray-100 transition-colors peer-checked:text-slate-400 peer-checked:line-through text-4xl">
+            Check off first item </label> <button
+            class="shrink-0 rounded-xl p-2 text-slate-400 transition hover:bg-slate-50 dark:hover:bg-gray-900 hover:text-slate-600"
+            aria-label="Remove">✕</button>
+        </div>
+      </li>
+      <li>
+        <div class="flex items-center gap-4 px-6 py-4"> <input type="checkbox" id="task3"
+            class="peer h-5 w-5 appearance-none rounded-md border-2 border-slate-300 transition-all checked:border-indigo-600 checked:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+          <label for="task3"
+            class="flex-1 cursor-pointer text-slate-700 dark:text-gray-100 transition-colors peer-checked:text-slate-400 peer-checked:line-through text-4xl">
+            Investigate race condition </label> <button
+            class="shrink-0 rounded-xl p-2 text-slate-400 transition hover:bg-slate-50 dark:hover:bg-gray-900 hover:text-slate-600"
+            aria-label="Remove">✕</button>
+        </div>
+      </li>
+    </ul>
+  </section>
+  <script type="module">
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    if (localStorage.getItem('theme') === 'dark') {
+      themeToggle.checked = true; htmlEl.classList.add('dark');
+    } themeToggle.addEventListener('change', () => {
+      if (themeToggle.checked) {
+        htmlEl.classList.add('dark'); localStorage.setItem('theme', 'dark');
+      } else {
+        htmlEl.classList.remove('dark'); localStorage.setItem('theme', 'light');
+      }
+    }); 
+  </script>
+</body>
+
+</html>
